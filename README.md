@@ -1,2 +1,5 @@
-# codeaibc-mubashir418555-everafter
-EVERAFTER by Mubashir khan
+# EVERAFTER
+
+Built by **Mubashir khan** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/mubashir418555/everafter/
